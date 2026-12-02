@@ -36,9 +36,26 @@ jobs:
         run: node scripts/facebook-feed.mjs
         env:
           FACEBOOK_PAGE_ACCESS_TOKEN: ${{ secrets.FACEBOOK_PAGE_ACCESS_TOKEN }}
+      - name: Restore last good YouTube snapshot
+        id: youtube-cache
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/rtpband-youtube
+          key: rtpband-youtube-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rtpband-youtube-v1-
       - name: Refresh YouTube videos
+        id: youtube
         if: github.event_name != 'pull_request'
         run: node scripts/youtube-feed.mjs
+      - name: Save last good YouTube snapshot
+        if: steps.youtube.outputs.cache_key != '' && !startsWith(steps.youtube-cache.outputs.cache-matched-key, format('rtpband-youtube-v1-{0}-', steps.youtube.outputs.cache_key))
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/rtpband-youtube
+          key: rtpband-youtube-v1-${{ steps.youtube.outputs.cache_key }}-${{ github.run_id }}-${{ github.run_attempt }}
       - run: npm run build
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

@@ -25,3 +25,18 @@ npm run preview    # ดูผล build
 บนหน้าจอมือถือ เว็บไซต์ใช้ `mobileImage`, `mobileAlt` และ `kind` สร้างการ์ดข่าวจากไฟล์ใน `public/media/` แล้วเปิดโพสต์ใน Facebook เมื่อแตะ เพื่อหลีกเลี่ยง `ERR_BLOCKED_BY_RESPONSE` จากเบราว์เซอร์มือถือ ส่วน Facebook iframe และ Page Plugin จะโหลดเฉพาะหน้าจอที่กว้างกว่า 700px
 
 > Facebook ไม่อนุญาตให้ดึงข้อมูลอัตโนมัติ ภาพใน `public/media/` ตอนนี้เป็นภาพประกอบชั่วคราว ควรแทนที่ด้วยภาพจริงจากเพจ (ที่หน่วยงานมีสิทธิ์ใช้)
+
+### YouTube refresh and fallback
+
+The Pages build refreshes the three video cards using the verified channel ID.
+It tries RSS first, then the channel's Videos tab. A refresh replaces the cards
+only after all three local JPEGs have been downloaded. If YouTube is unavailable,
+the build uses the latest complete cached snapshot, or the three cards and
+images shipped in this repository if the cache is cold or incomplete. The
+bundled snapshot comes from the last successful public build on December 1,
+2026 at 22:30 UTC. An upstream outage does not stop the rest of the site build.
+
+Run `npm test` for the refresh and outage checks. To update the bundled snapshot
+intentionally, run `node scripts/youtube-feed.mjs` and review the three cards in
+`src/data/youtube-feed.json` and their corresponding files under `public/media`.
+Do not replace the seed with an incomplete result.

@@ -1,1 +1,31 @@
-{"channelUrl":"https://www.youtube.com/@ฝ่ายดนตรีกองสวัสดิการ","videos":[]}
+{
+  "channelUrl": "https://www.youtube.com/channel/UCQdBOTZ4d9dOp0Kr8sulu4A",
+  "channelId": "UCQdBOTZ4d9dOp0Kr8sulu4A",
+  "updatedAt": "2026-12-01T22:30:38.260Z",
+  "videos": [
+    {
+      "id": "1OJWMigqDoA",
+      "title": "💦 สุขสันต์วันปีใหม่ไทย💦 เทศกาลสงกรานต์ ประจำปี ๒๕๖๙ 💦เนื่องในโอกาสเทศกาลสงกรานต์✨",
+      "published": "2026-04-13T12:52:47+00:00",
+      "date": "2026-04-13",
+      "url": "https://www.youtube.com/watch?v=1OJWMigqDoA",
+      "poster": "/media/youtube-1OJWMigqDoA.jpg"
+    },
+    {
+      "id": "z0nSJ411j7Y",
+      "title": "中泰共织春节情谊 (Zhōng-Tài gòng zhī Chūnjié qíngyì)",
+      "published": "2026-02-22T07:22:37+00:00",
+      "date": "2026-02-22",
+      "url": "https://www.youtube.com/watch?v=z0nSJ411j7Y",
+      "poster": "/media/youtube-z0nSJ411j7Y.jpg"
+    },
+    {
+      "id": "MKgLzdP9wNg",
+      "title": "🌸菊花台🌸🌸จวี๋ฮวาไถ🌸     เพลงประกอบภาพยนตร์เรื่อง \"ศึกโค่นบัลลังก์วังทอง\"",
+      "published": "2026-02-21T11:19:36+00:00",
+      "date": "2026-02-21",
+      "url": "https://www.youtube.com/watch?v=MKgLzdP9wNg",
+      "poster": "/media/youtube-MKgLzdP9wNg.jpg"
+    }
+  ]
+}
