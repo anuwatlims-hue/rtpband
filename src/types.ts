@@ -22,14 +22,6 @@ export interface Activity {
   videoUrl?: string;
 }
 
-export interface Photo {
-  id: string;
-  src: string;
-  alt: string;
-  caption: string;
-  category: Category;
-}
-
 export interface Video {
   id: string;
   title: string;
@@ -68,6 +60,5 @@ export interface SiteContent {
   phone: string;
   works: Work[];
   activities: Activity[];
-  photos: Photo[];
   videos: Video[];
 }
