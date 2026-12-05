@@ -1,7 +1,7 @@
 import type { SiteContent } from '../types';
 
 /**
- * Site content. Add new activities, photos and videos here (see README).
+ * Site content. Add new activities and videos here (see README).
  * Facebook blocks automated scraping, so items are curated manually from
  * https://www.facebook.com/ThaiPoliceBand/ — the selected latest post and the
  * live page feed are embedded separately with official Facebook plugins.
@@ -114,16 +114,6 @@ export const content: SiteContent = {
       summary: 'เปิดสอนดนตรีภาคทฤษฎีและปฏิบัติสำหรับผู้สนใจทุกวัย โดยบุคลากรของดุริยางค์ตำรวจ',
       image: '/media/school-photo.webp',
     },
-  ],
-  photos: [
-    { id: 'p1', src: '/media/thonglor-photo.webp', alt: 'ศิลปินและวงออร์เคสตราถ่ายภาพหมู่หน้าจอในงานคอนเสิร์ตการกุศล', caption: 'คอนเสิร์ตการกุศล THONG LOR: SYMPHONY OF GIVING', category: 'concert' },
-    { id: 'p2', src: '/media/orchestra-photo.webp', alt: 'วง Pop Orchestra ดุริยางค์ตำรวจบรรเลงบนเวที', caption: 'วง Pop Orchestra บรรเลงบนเวที', category: 'concert' },
-    { id: 'p3', src: '/media/parade-photo.webp', alt: 'วงโยธวาทิตดุริยางค์ตำรวจในชุดปกติขาว', caption: 'วงโยธวาทิตในงานพิธีการ', category: 'ceremony' },
-    { id: 'p4', src: '/media/bagpipe-photo.webp', alt: 'วงปี่สก็อตดุริยางค์ตำรวจเดินเข้าสู่เวทีในงานประชุม', caption: 'วงปี่สก็อตบรรเลงในงานพิธี', category: 'ceremony' },
-    { id: 'p5', src: '/media/festival-photo.webp', alt: 'ขบวนพาเหรดวงดนตรีตำรวจไทยบนถนน', caption: 'ขบวนพาเหรดงานแสดงวงดนตรีตำรวจโลก ครั้งที่ 23', category: 'community' },
-    { id: 'p9', src: '/media/ceremony-photo.webp', alt: 'โปสเตอร์ แด่…ผู้พิทักษ์สันติราษฎร์ 13 บทเพลงตำรวจ', caption: 'แด่…ผู้พิทักษ์สันติราษฎร์ 13 บทเพลงตำรวจ', category: 'community' },
-    { id: 'p6', src: '/media/thai-photo.webp', alt: 'วงดนตรีไทยดุริยางค์ตำรวจในพิธีถวายผ้าพระกฐิน', caption: 'วงดนตรีไทย พิธีถวายผ้าพระกฐินพระราชทาน วัดตรีทศเทพ', category: 'ceremony' },
-    { id: 'p7', src: '/media/school-photo.webp', alt: 'ครูและนักเรียนโรงเรียนการดนตรี ดุริยางค์ตำรวจ', caption: 'ครูและนักเรียนโรงเรียนการดนตรี', category: 'education' },
   ],
   // Add Facebook or YouTube video URLs here, e.g.
   // { id: 'v1', title: '...', url: 'https://www.facebook.com/ThaiPoliceBand/videos/123', poster: '/media/concert.svg' }
